@@ -11,7 +11,7 @@ The **Retinal Image Classification and Disease Prediction** project is an intell
 
 Developed using **Python**, **TensorFlow/Keras**, **OpenCV**, **NumPy**, and **Convolutional Neural Networks (CNNs)**, the application performs image preprocessing, feature extraction, model training, and disease prediction to accurately recognize retinal conditions. By combining medical image analysis with artificial intelligence, the project demonstrates how deep learning can improve diagnostic efficiency, reduce manual effort, and support healthcare professionals in clinical decision-making.
 
-This project showcases the practical application of AI in healthcare by developing a scalable and intelligent image classification system 
+
 ---
 
 # 🎯 Project Objective
@@ -24,7 +24,7 @@ The primary objective of this project is to develop a deep learning-based retina
 
 Retinal diseases such as diabetic retinopathy, glaucoma, and age-related macular degeneration can lead to permanent vision loss if not diagnosed at an early stage. Manual examination of retinal images is often time-consuming and requires specialized medical expertise, making early screening challenging in many healthcare environments.
 
-This project was developed to explore the potential of Artificial Intelligence in transforming medical diagnostics through automated retinal image analysis. By applying deep learning and computer vision techniques, the system provides faster and more consistent disease prediction while demonstrating the growing role of AI in improving healthcare accessibility, diagnostic efficiency, and clinical decision-making.
+This project was developed to explore the potential of Artificial Intelligence in transforming medical diagnostics through automated retinal image analysis. By applying deep learning and computer vision techniques, the system provides faster and more consistent disease prediction 
 
 # 🛠️ Technology Stack
 
@@ -79,7 +79,7 @@ The system processes retinal fundus images through image preprocessing technique
 
 The application begins by loading retinal fundus images and applying preprocessing techniques such as resizing, normalization, and image enhancement to improve data quality. The processed images are then used to train a Convolutional Neural Network capable of automatically learning complex visual features associated with retinal diseases.
 
-Once trained, the model analyzes unseen retinal images, classifies them into predefined disease categories, and generates predictions based on learned patterns. The performance of the model is evaluated using standard classification metrics to ensure reliability and diagnostic accuracy.
+Once trained, the model analyzes unseen retinal images, classifies them into predefined disease categories, and generates predictions based on learned patterns. 
 
 ---
 
@@ -114,13 +114,12 @@ Evaluate Performance
 
 - # 🌍 Applications
 
-The **Retinal Image Classification and Disease Prediction** system can be applied in hospitals, eye care clinics, diagnostic centers, telemedicine platforms, and healthcare research institutions to assist in the early detection of retinal diseases. The solution supports ophthalmologists by providing AI-assisted diagnosis, enabling faster screening, improved diagnostic accuracy, and timely medical intervention. It can also serve as a decision-support tool in large-scale eye health screening programs, particularly in regions with limited access to specialized healthcare professionals.
-
+The **Retinal Image Classification and Disease Prediction** system can be applied in hospitals, eye care clinics, diagnostic centers, telemedicine platforms, and healthcare research institutions to assist in the early detection of retinal diseases. The solution supports ophthalmologists by providing AI-assisted diagnosis, enabling faster screening, improved diagnostic accuracy, and timely medical intervention. 
 ---
 
 # 🧪 Testing
 
-The model was tested using retinal fundus images to evaluate its classification performance and prediction accuracy. The testing process included image preprocessing validation, model training and validation, prediction analysis, and performance evaluation using standard machine learning metrics. Functional testing confirmed reliable image processing, accurate disease classification, and consistent model performance across different retinal image samples.
+The model was tested using retinal fundus images to evaluate its classification performance and prediction accuracy. The testing process included image preprocessing validation, model training and validation, prediction analysis, and performance evaluation using standard machine learning metrics. 
 
 ---
 
